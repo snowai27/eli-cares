@@ -473,10 +473,10 @@ a {
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
-  gap: clamp(32px, 4vw, 48px) clamp(24px, 3.5vw, 44px);
-  max-width: 960px;
+  gap: clamp(38px, 5vw, 56px) clamp(28px, 6vw, 76px);
+  max-width: 860px;
   margin: 0 auto;
 }
 
@@ -488,14 +488,14 @@ a {
 }
 
 .service-badge {
-  width: clamp(114px, 12.5vw, 136px);
-  height: clamp(114px, 12.5vw, 136px);
+  width: clamp(118px, 14vw, 142px);
+  height: clamp(118px, 14vw, 142px);
   border-radius: 50%;
   background-color: var(--accent-lavender-circle);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   transition: transform 0.22s ease;
 }
 
@@ -511,7 +511,7 @@ a {
 .service-title {
   margin: 0 0 8px 0;
   font-family: var(--font-sans);
-  font-size: clamp(1.18rem, 1.55vw, 1.38rem);
+  font-size: clamp(1.2rem, 1.65vw, 1.42rem);
   font-weight: 600;
   line-height: 1.25;
   color: var(--ink-primary);
@@ -519,8 +519,8 @@ a {
 
 .service-desc {
   margin: 0;
-  max-width: 310px;
-  font-size: clamp(1rem, 1.2vw, 1.1rem);
+  max-width: 340px;
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
   font-weight: 500;
   line-height: 1.42;
   color: var(--ink-primary);

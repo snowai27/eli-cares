@@ -47,14 +47,17 @@
       heroCta: 'Laten we kennismaken',
       handsAlt: 'Illustratie van twee helpende handen',
       servicesHeading: 'Diensten',
-      service1Title: 'Organisatie, Planning & Businessbeheer',
+      service1Title: 'Klanttevredenheid',
       service1Desc:
-        'Structuur en overzicht voor jouw bedrijf. Ik help je met al je vragen over je onderneming: jij doet wat je leuk vindt, en ik pak de lastige dingen op.',
-      service2Title: 'Relatiebeheer',
+        'Makkelijk, snel en zonder gedoe, met jouw persoonlijke touch. Geen koude bots die je klanten teleurstellen.',
+      service2Title: 'Organisatie, Planning & Businessbeheer',
       service2Desc:
-        'Hulp bij het opbouwen en onderhouden van contacten, ondernemers met elkaar verbinden en handige diensten op maat.',
-      service3Title: 'Digitale technologie',
+        'Structuur en overzicht voor jouw bedrijf. Ik help je met al je vragen over je onderneming: jij doet wat je leuk vindt, en ik pak de lastige dingen op.',
+      service3Title: 'Relatiebeheer',
       service3Desc:
+        'Hulp bij het opbouwen en onderhouden van contacten, ondernemers met elkaar verbinden en handige diensten op maat.',
+      service4Title: 'Digitale technologie',
+      service4Desc:
         'AI-tools, apps en websites op maat die jouw administratie een stuk makkelijker maken, zonder extra personeel nodig te hebben.',
       whyHeading: 'Waarom Eli-Cares?',
       whyP1:
@@ -121,14 +124,17 @@
       heroCta: "Let's get acquainted",
       handsAlt: 'Illustration of two helping hands',
       servicesHeading: 'Services',
-      service1Title: 'Organization, Planning & Business Management',
+      service1Title: 'Customer Satisfaction',
       service1Desc:
-        'Structure and clarity for your business. I help you with all your business questions: you do what you love, and I take care of the tricky stuff.',
-      service2Title: 'Relationship Management',
+        'Easy, fast, and hassle-free, with your personal touch. No cold bots that disappoint your customers.',
+      service2Title: 'Organization, Planning & Business Management',
       service2Desc:
-        'Help building and maintaining contacts, connecting entrepreneurs with one another, and practical tailored services.',
-      service3Title: 'Digital Technology',
+        'Structure and clarity for your business. I help you with all your business questions: you do what you love, and I take care of the tricky stuff.',
+      service3Title: 'Relationship Management',
       service3Desc:
+        'Help building and maintaining contacts, connecting entrepreneurs with one another, and practical tailored services.',
+      service4Title: 'Digital Technology',
+      service4Desc:
         'Tailored AI tools, apps, and websites that make your administration a lot easier, without needing to hire extra staff.',
       whyHeading: 'Why Eli-Cares?',
       whyP1:
@@ -195,14 +201,17 @@
       heroCta: 'Conozcámonos',
       handsAlt: 'Ilustración de dos manos amigas',
       servicesHeading: 'Servicios',
-      service1Title: 'Organización, Planificación y Gestión Empresarial',
+      service1Title: 'Satisfacción del Cliente',
       service1Desc:
-        'Estructura y claridad para tu negocio. Te ayudo con todas tus dudas sobre tu empresa: tú haces lo que te apasiona y yo me encargo de lo complicado.',
-      service2Title: 'Gestión de Relaciones',
+        'Fácil, rápido y sin complicaciones, con tu toque personal. Sin bots fríos que decepcionen a tus clientes.',
+      service2Title: 'Organización, Planificación y Gestión Empresarial',
       service2Desc:
-        'Ayuda para construir y mantener contactos, conectar a emprendedores entre sí y servicios prácticos a medida.',
-      service3Title: 'Tecnología digital',
+        'Estructura y claridad para tu negocio. Te ayudo con todas tus dudas sobre tu empresa: tú haces lo que te apasiona y yo me encargo de lo complicado.',
+      service3Title: 'Gestión de Relaciones',
       service3Desc:
+        'Ayuda para construir y mantener contactos, conectar a emprendedores entre sí y servicios prácticos a medida.',
+      service4Title: 'Tecnología digital',
+      service4Desc:
         'Herramientas de IA, apps y sitios web a medida que hacen tu administración mucho más fácil, sin necesidad de contratar personal extra.',
       whyHeading: '¿Por qué Eli-Cares?',
       whyP1:
