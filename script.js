@@ -47,23 +47,30 @@
       heroCta: 'Laten we kennismaken',
       handsAlt: 'Illustratie van twee helpende handen',
       servicesHeading: 'Diensten',
-      service1Title: 'Ondersteuning bij klantcontact',
-      service1Desc: 'Zorgen voor klanttevredenheid',
-      service2Title: 'Agendabeheer',
-      service2Desc: 'Je planning onder controle',
-      service3Title: 'Tussenpersoon & Relatiebeheer',
-      service3Desc: 'Hulp bij verzekeringen en andere handige diensten op maat',
-      service4Title: 'Digitale technologie',
-      service4Desc: 'AI-tools op maat',
+      service1Title: 'Organisatie, Planning & Businessbeheer',
+      service1Desc:
+        'Structuur en overzicht voor jouw bedrijf. Ik help je met al je vragen over je onderneming: jij doet wat je leuk vindt, en ik pak de lastige dingen op.',
+      service2Title: 'Relatiebeheer',
+      service2Desc:
+        'Hulp bij het opbouwen en onderhouden van contacten, ondernemers met elkaar verbinden en handige diensten op maat.',
+      service3Title: 'Digitale technologie',
+      service3Desc:
+        'AI-tools, apps en websites op maat die jouw administratie een stuk makkelijker maken, zonder extra personeel nodig te hebben.',
       whyHeading: 'Waarom Eli-Cares?',
       whyP1:
-        'Laten we eerlijk zijn: de administratie, de regels en de officiële kanalen in Nederland kunnen behoorlijk ingewikkeld en overweldigend zijn.',
+        'Laten we eerlijk zijn: de administratie, de regels en al die officiële kanalen in Nederland kunnen best ingewikkeld en overweldigend zijn.',
       whyP2:
-        'Omdat ik zelf ook de uitdaging heb gehad om hier mijn weg te vinden, begrijp ik als geen ander hoe frustrerend het is als alles in moeilijke ambtelijke taal wordt uitgelegd.',
+        'Omdat ik zelf ook de uitdaging heb gehad om hier mijn weg te vinden, snap ik als geen ander hoe frustrerend het is als alles in moeilijke ambtelijke taal wordt uitgelegd.',
       whyP3:
-        'Daarom is mijn missie bij Eli-Cares heel eenvoudig: heldere, praktische ondersteuning in mensentaal voor iedere kleine ondernemer die het overzicht wil bewaren. Bij Eli-Cares verbinden we ook verschillende ondernemers met elkaar, zodat we ook elkaar kunnen helpen.',
+        'Daarom is mijn missie bij Eli-Cares heel simpel: duidelijke, praktische hulp in gewone mensentaal voor iedere kleine ondernemer die graag overzicht houdt. Zit je in de voorbereidings- of beginfase van jouw onderneming en twijfel je nog over welke stappen je moet nemen? Of heb je al een onderneming, maar voel je dat je tijd tekortkomt door alle administratie en boekhouding? Ik help je graag!',
       whyP4:
-        'Handig om te weten: Spreek je liever Engels of Spaans, of ken je ondernemers voor wie dat fijner is? Geen probleem, je kunt bij mij terecht in het Nederlands, Engels en Spaans. Samen maken we het ondernemerschap een stuk makkelijker, overzichtelijker en houden we het gezellig!',
+        'Wat ik zelf ook heel leuk en handig vind, is verschillende ondernemers met elkaar verbinden, zodat we elkaar verder kunnen helpen en fijn kunnen samenwerken.',
+      whyP5:
+        'Handig om te weten: Spreek je liever Engels of Spaans, of ken je ondernemers voor wie dat fijner is? Geen probleem! Je kunt bij mij terecht in het Nederlands, Engels en Spaans.',
+      whyP6:
+        'En nog iets belangrijks: Eli-Cares is geen personeel in vaste dienst. Mijn diensten zijn altijd op maat en per specifiek project. Ik ben die goede vriend die je belt als je hulp nodig hebt en die er gewoon voor je is... je zit nergens aan vast!',
+      whyP7:
+        'Ik help je graag om het ondernemen een stuk makkelijker, overzichtelijker en vooral gezelliger te maken!',
       contactHeading: 'Laten we kennismaken',
       formNameLabel: 'Naam',
       formNamePlaceholder: 'Naam',
@@ -71,7 +78,7 @@
       formEmailPlaceholder: 'E-mail',
       formMessageLabel: 'Bericht',
       formMessagePlaceholder: 'Bericht',
-      formSubmit: 'Verzenden!',
+      formSubmit: 'Stuur maar door!',
       formSending: 'Bezig met verzenden...',
       formMailtoSubjectPrefix: 'Eli-Cares contact',
       formErrRequired: 'Vul alsjeblieft je naam, e-mailadres en bericht in.',
@@ -82,7 +89,7 @@
       formErrNetwork:
         'Verzenden is niet gelukt. Stuur gerust direct een e-mail naar info@eli-cares.com.',
       contactInfoHeading: 'Contact info',
-      phonePlaceholder: 'phone/WhatsApp',
+      phonePlaceholder: 'Telefoon / WhatsApp',
       footerPrivacy: 'Privacy (AVG)',
       privacyTitle: 'Privacyverklaring (AVG)',
       privacyText1:
@@ -114,23 +121,30 @@
       heroCta: "Let's get acquainted",
       handsAlt: 'Illustration of two helping hands',
       servicesHeading: 'Services',
-      service1Title: 'Customer contact support',
-      service1Desc: 'Ensuring customer satisfaction',
-      service2Title: 'Calendar management',
-      service2Desc: 'Your schedule under control',
-      service3Title: 'Intermediary & Relationship management',
-      service3Desc: 'Help with insurance and other tailored services',
-      service4Title: 'Digital technology',
-      service4Desc: 'Tailored AI tools',
+      service1Title: 'Organization, Planning & Business Management',
+      service1Desc:
+        'Structure and clarity for your business. I help you with all your business questions: you do what you love, and I take care of the tricky stuff.',
+      service2Title: 'Relationship Management',
+      service2Desc:
+        'Help building and maintaining contacts, connecting entrepreneurs with one another, and practical tailored services.',
+      service3Title: 'Digital Technology',
+      service3Desc:
+        'Tailored AI tools, apps, and websites that make your administration a lot easier, without needing to hire extra staff.',
       whyHeading: 'Why Eli-Cares?',
       whyP1:
-        "Let's be honest: administration, regulations, and official channels in the Netherlands can be quite complicated and overwhelming.",
+        "Let's be honest: administration, regulations, and all those official channels in the Netherlands can be quite complicated and overwhelming.",
       whyP2:
         'Because I have faced the challenge of finding my own way here, I understand better than anyone how frustrating it is when everything is explained in difficult bureaucratic language.',
       whyP3:
-        'That is why my mission at Eli-Cares is simple: clear, practical support in plain language for every small business owner who wants to stay on top of things. At Eli-Cares, we also connect entrepreneurs with one another so we can help each other too.',
+        'That is why my mission at Eli-Cares is simple: clear, practical help in plain human language for every small business owner who wants to stay on top of things. Are you in the preparation or startup phase of your business and unsure which steps to take next? Or do you already run a business, but feel short on time because of all the admin and bookkeeping? I would love to help!',
       whyP4:
-        'Good to know: Do you prefer speaking English or Spanish, or do you know entrepreneurs who feel more comfortable that way? No problem — you can reach out to me in Dutch, English, and Spanish. Together we make entrepreneurship a lot easier, clearer, and more enjoyable!',
+        'Something I also genuinely enjoy and find super valuable is connecting entrepreneurs with each other, so we can help one another grow and collaborate smoothly.',
+      whyP5:
+        'Good to know: Do you prefer speaking English or Spanish, or do you know entrepreneurs who feel more comfortable that way? No problem! You can reach out to me in Dutch, English, and Spanish.',
+      whyP6:
+        "And one more important thing: Eli-Cares is not permanent staff on your payroll. My services are always tailored and project-based. I'm that good friend you call when you need a hand and who's simply there for you... no strings attached!",
+      whyP7:
+        'I would love to help make entrepreneurship a lot easier, clearer, and above all more enjoyable for you!',
       contactHeading: "Let's get acquainted",
       formNameLabel: 'Name',
       formNamePlaceholder: 'Name',
@@ -138,7 +152,7 @@
       formEmailPlaceholder: 'Email',
       formMessageLabel: 'Message',
       formMessagePlaceholder: 'Message',
-      formSubmit: 'Send!',
+      formSubmit: 'Send it over!',
       formSending: 'Sending...',
       formMailtoSubjectPrefix: 'Eli-Cares inquiry',
       formErrRequired: 'Please fill in your name, email address, and message.',
@@ -149,7 +163,7 @@
       formErrNetwork:
         'Could not send the form right now. Please email info@eli-cares.com directly.',
       contactInfoHeading: 'Contact info',
-      phonePlaceholder: 'phone/WhatsApp',
+      phonePlaceholder: 'Phone / WhatsApp',
       footerPrivacy: 'Privacy (GDPR)',
       privacyTitle: 'Privacy Notice (GDPR)',
       privacyText1:
@@ -181,23 +195,30 @@
       heroCta: 'Conozcámonos',
       handsAlt: 'Ilustración de dos manos amigas',
       servicesHeading: 'Servicios',
-      service1Title: 'Apoyo en atención al cliente',
-      service1Desc: 'Cuidando la satisfacción del cliente',
-      service2Title: 'Gestión de agenda',
-      service2Desc: 'Tu planificación bajo control',
-      service3Title: 'Intermediación y gestión de relaciones',
-      service3Desc: 'Ayuda con seguros y otros servicios prácticos a medida',
-      service4Title: 'Tecnología digital',
-      service4Desc: 'Herramientas de IA a medida',
+      service1Title: 'Organización, Planificación y Gestión Empresarial',
+      service1Desc:
+        'Estructura y claridad para tu negocio. Te ayudo con todas tus dudas sobre tu empresa: tú haces lo que te apasiona y yo me encargo de lo complicado.',
+      service2Title: 'Gestión de Relaciones',
+      service2Desc:
+        'Ayuda para construir y mantener contactos, conectar a emprendedores entre sí y servicios prácticos a medida.',
+      service3Title: 'Tecnología digital',
+      service3Desc:
+        'Herramientas de IA, apps y sitios web a medida que hacen tu administración mucho más fácil, sin necesidad de contratar personal extra.',
       whyHeading: '¿Por qué Eli-Cares?',
       whyP1:
-        'Seamos sinceros: la administración, las normas y los canales oficiales en los Países Bajos pueden resultar bastante complicados y abrumadores.',
+        'Seamos sinceros: la administración, las normas y todos esos canales oficiales en los Países Bajos pueden resultar bastante complicados y abrumadores.',
       whyP2:
         'Como yo misma tuve el reto de abrirme camino aquí, entiendo mejor que nadie lo frustrante que es cuando todo se explica en un lenguaje burocrático difícil.',
       whyP3:
-        'Por eso mi misión en Eli-Cares es muy sencilla: apoyo claro y práctico en un lenguaje cercano para cada pequeño emprendedor que quiera mantener el control. En Eli-Cares también conectamos a distintos emprendedores entre sí para que podamos ayudarnos mutuamente.',
+        'Por eso mi misión en Eli-Cares es muy sencilla: ayuda clara y práctica en un lenguaje cercano para cada pequeño emprendedor que quiera mantener el control. ¿Estás en la fase de preparación o inicio de tu negocio y dudas sobre qué pasos dar? ¿O ya tienes tu empresa, pero sientes que te falta tiempo por toda la administración y contabilidad? ¡Estaré encantada de ayudarte!',
       whyP4:
-        'Bueno saberlo: ¿Prefieres hablar inglés o español, o conoces a emprendedores para quienes eso sea más cómodo? No hay problema: puedes contar conmigo en neerlandés, inglés y español. ¡Juntos hacemos que emprender sea mucho más fácil, organizado y agradable!',
+        'Algo que también disfruto muchísimo y me parece muy valioso es conectar a distintos emprendedores entre sí, para que podamos ayudarnos mutuamente y colaborar de forma agradable.',
+      whyP5:
+        'Bueno saberlo: ¿Prefieres hablar inglés o español, o conoces a emprendedores para quienes eso sea más cómodo? ¡Sin problema! Puedes contar conmigo en neerlandés, inglés y español.',
+      whyP6:
+        'Y algo más muy importante: Eli-Cares no es personal fijo en nómina. Mis servicios son siempre a medida y por proyecto específico. Soy esa buena amiga a la que llamas cuando necesitas ayuda y que simplemente está ahí para ti... ¡sin compromisos fijos!',
+      whyP7:
+        '¡Me encantará ayudarte a hacer que emprender sea mucho más fácil, organizado y, sobre todo, más agradable!',
       contactHeading: 'Conozcámonos',
       formNameLabel: 'Nombre',
       formNamePlaceholder: 'Nombre',
@@ -205,7 +226,7 @@
       formEmailPlaceholder: 'Correo electrónico',
       formMessageLabel: 'Mensaje',
       formMessagePlaceholder: 'Mensaje',
-      formSubmit: '¡Enviar!',
+      formSubmit: '¡Envíamelo!',
       formSending: 'Enviando...',
       formMailtoSubjectPrefix: 'Contacto Eli-Cares',
       formErrRequired: 'Por favor, completa tu nombre, correo electrónico y mensaje.',
@@ -216,7 +237,7 @@
       formErrNetwork:
         'No se pudo enviar el mensaje en este momento. Escríbeme directamente a info@eli-cares.com.',
       contactInfoHeading: 'Información de contacto',
-      phonePlaceholder: 'teléfono/WhatsApp',
+      phonePlaceholder: 'Teléfono / WhatsApp',
       footerPrivacy: 'Privacidad (RGPD)',
       privacyTitle: 'Aviso de Privacidad (RGPD)',
       privacyText1:
