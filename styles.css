@@ -928,10 +928,6 @@ a {
     grid-template-columns: 1fr;
     gap: 36px;
   }
-
-  .contact-list {
-    align-items: center;
-  }
 }
 
 @media (max-width: 680px) {
