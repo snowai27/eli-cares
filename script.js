@@ -93,6 +93,7 @@
         'Verzenden is niet gelukt. Stuur gerust direct een e-mail naar info@eli-cares.com.',
       contactInfoHeading: 'Contact info',
       phonePlaceholder: 'Telefoon / WhatsApp',
+      footerCompanyHeading: 'BEDRIJFSGEGEVENS',
       footerPrivacy: 'Privacy (AVG)',
       privacyTitle: 'Privacyverklaring (AVG)',
       privacyText1:
@@ -170,6 +171,7 @@
         'Could not send the form right now. Please email info@eli-cares.com directly.',
       contactInfoHeading: 'Contact info',
       phonePlaceholder: 'Phone / WhatsApp',
+      footerCompanyHeading: 'COMPANY DETAILS',
       footerPrivacy: 'Privacy (GDPR)',
       privacyTitle: 'Privacy Notice (GDPR)',
       privacyText1:
@@ -247,6 +249,7 @@
         'No se pudo enviar el mensaje en este momento. Escríbeme directamente a info@eli-cares.com.',
       contactInfoHeading: 'Información de contacto',
       phonePlaceholder: 'Teléfono / WhatsApp',
+      footerCompanyHeading: 'DATOS DE LA EMPRESA',
       footerPrivacy: 'Privacidad (RGPD)',
       privacyTitle: 'Aviso de Privacidad (RGPD)',
       privacyText1:
