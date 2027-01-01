@@ -17,4 +17,4 @@ Then open `http://127.0.0.1:8000`.
 ## Quick Configuration (`script.js`)
 - **`CONTACT_EMAIL`**: `info@eli-cares.com`
 - **`CONTACT_ENDPOINT`**: Optional serverless JSON endpoint (e.g., Cloudflare Worker or Coolify/Resend API) for direct form delivery. When empty, submissions transparently open a pre-filled `mailto:` draft.
-- **`SOCIAL_URLS`**: Add live Facebook, YouTube, LinkedIn, and Instagram URLs when ready.
+- **LinkedIn**: The footer links to https://www.linkedin.com/company/eli-cares/ (set directly in `index.html`).

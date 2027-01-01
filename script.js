@@ -13,17 +13,6 @@
   const CONTACT_ENDPOINT = 'https://api.eli-cares.com/api/contact';
   const CONTACT_EMAIL = 'info@eli-cares.com';
 
-  /**
-   * Optional external social profile URLs — populate when profiles are ready.
-   * Empty strings gently guide visitors to the contact form instead of broken links.
-   */
-  const SOCIAL_URLS = {
-    facebook: '',
-    youtube: '',
-    linkedin: '',
-    instagram: '',
-  };
-
   const TRANSLATIONS = {
     nl: {
       metaTitle: 'Eli-Cares — Virtual Assistant | Jouw helpende hand',
@@ -272,22 +261,6 @@
   if (footerYearEl) {
     footerYearEl.textContent = String(new Date().getFullYear());
   }
-
-  // Configure external social links if provided in SOCIAL_URLS
-  document.querySelectorAll('[data-social]').forEach((link) => {
-    const key = link.getAttribute('data-social');
-    const url = SOCIAL_URLS[key];
-    if (url) {
-      link.setAttribute('href', url);
-      link.setAttribute('target', '_blank');
-      link.setAttribute('rel', 'noopener noreferrer');
-    } else {
-      link.addEventListener('click', () => {
-        const nameInput = document.getElementById('contact-name');
-        if (nameInput) nameInput.focus();
-      });
-    }
-  });
 
   function updateMenuToggleLabel() {
     if (!menuToggle || !mobileDrawer) return;
