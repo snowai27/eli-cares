@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eli-Cares — Virtual Assistant | Jouw helpende hand</title>
+  <meta name="description" content="Eli-Cares biedt heldere, praktische Virtual Assistant ondersteuning in mensentaal voor kleine ondernemers in Nederland — in het Nederlands, Engels en Spaans.">
+  <link rel="canonical" href="https://eli-cares.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eli-cares.com/">
+  <meta property="og:title" content="Eli-Cares — Virtual Assistant">
+  <meta property="og:description" content="Heldere, praktische ondersteuning in mensentaal voor iedere kleine ondernemer — Nederlands, Engels en Spaans.">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+
+  <!-- Self-hosted GDPR-clean fonts & styles -->
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Eli-Cares",
+    "description": "Virtual Assistant services for small business owners in the Netherlands in Dutch, English, and Spanish.",
+    "url": "https://eli-cares.com",
+    "email": "info@eli-cares.com",
+    "areaServed": "NL",
+    "availableLanguage": ["Dutch", "English", "Spanish"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Ga naar inhoud</a>
+
+  <!-- ==================== HERO & HEADER ==================== -->
+  <div class="hero-wrapper">
+    <!-- Top-right flush lavender organic shape (sits directly under the header hairline) -->
+    <svg class="hero-shape-top-right" viewBox="0 0 360 220" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#CCBAE0" d="M 0,0 L 360,0 L 360,210 C 315,155 282,115 210,104 C 122,90 42,88 0,0 Z"/>
+    </svg>
+
+    <!-- Single exact hairline at --header-hairline-y (cleanly broken behind .brand) -->
+    <div class="header-hairline-full" aria-hidden="true"></div>
+
+    <!-- Header bar -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand" aria-label="Eli-Cares Virtual Assistant — Home" data-i18n-aria-label="brandAriaLabel">
+          <img
+            src="assets/logo-brand.svg"
+            alt=""
+            class="brand-mark"
+            width="186"
+            height="124"
+          >
+          <span class="brand-subtitle" data-i18n="brandSubtitle">VIRTUAL ASSISTANT</span>
+          <svg class="brand-swash" viewBox="0 0 116 14" aria-hidden="true">
+            <path d="M 6,11 Q 58,1 110,9 Q 58,6 6,11 Z" fill="#D5B895"/>
+          </svg>
+        </a>
+
+        <div class="header-nav-zone">
+          <div class="nav-row">
+            <nav class="main-nav" aria-label="Hoofdnavigatie" data-i18n-aria-label="mainNavLabel" id="main-nav">
+              <a href="#home" class="nav-link is-active" aria-current="page" data-nav="home" data-i18n="navHome">HOME</a>
+              <a href="#diensten" class="nav-link" data-nav="diensten" data-i18n="navServices">DIENSTEN</a>
+              <a href="#over-mij" class="nav-link" data-nav="over-mij" data-i18n="navAbout">OVER MIJ</a>
+              <a href="#contact" class="nav-link" data-nav="contact" data-i18n="navContact">CONTACT</a>
+            </nav>
+
+            <span class="nav-separator" aria-hidden="true">|</span>
+
+            <div class="lang-switcher" role="group" aria-label="Taalkeuze" data-i18n-aria-label="langSwitcherLabel">
+              <button type="button" class="lang-btn is-active" data-lang="nl" aria-pressed="true">NL</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+              <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+            </div>
+
+            <button
+              type="button"
+              class="mobile-menu-toggle"
+              aria-expanded="false"
+              aria-controls="mobile-drawer"
+              aria-label="Menu openen"
+              data-i18n-aria-label="menuOpenLabel"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile nav drawer -->
+      <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobiele navigatie" data-i18n-aria-label="mobileNavLabel" hidden>
+        <a href="#home" class="mobile-nav-link is-active" data-nav="home" data-i18n="navHome">HOME</a>
+        <a href="#diensten" class="mobile-nav-link" data-nav="diensten" data-i18n="navServices">DIENSTEN</a>
+        <a href="#over-mij" class="mobile-nav-link" data-nav="over-mij" data-i18n="navAbout">OVER MIJ</a>
+        <a href="#contact" class="mobile-nav-link" data-nav="contact" data-i18n="navContact">CONTACT</a>
+      </nav>
+    </header>
+
+    <!-- Hero main content -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading" class="hero-headline">
+            <span class="hero-line" data-i18n="heroLine1">Hi, ik ben Eli-Cares,</span>
+            <span class="hero-line" data-i18n="heroLine2">jouw helpende hand.</span>
+          </h1>
+          <a href="#contact" class="btn-primary-cta" data-i18n="heroCta">Laten we kennismaken</a>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/helping-hands.svg"
+            alt="Illustratie van twee helpende handen"
+            data-i18n-alt="handsAlt"
+            class="hero-hands"
+            width="222"
+            height="232"
+          >
+        </div>
+      </div>
+
+      <!-- Organic layered hero waves transitioning seamlessly into Diensten (#F1F1E5) -->
+      <svg class="hero-bottom-waves" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+        <!-- Left soft lavender organic wave -->
+        <path fill="#CCBAE0" d="M 0,48 C 125,80 280,185 450,275 L 0,320 Z"/>
+        <!-- Right warm tan organic wave rising behind the lower hand -->
+        <path fill="#DFC19B" d="M 1200,0 C 1030,68 925,138 780,186 C 645,230 560,255 460,286 L 1200,320 Z"/>
+        <!-- Foreground ivory curve into Diensten -->
+        <path fill="#F1F1E5" d="M 0,248 C 190,304 370,295 575,236 C 785,175 985,180 1200,256 L 1200,320 L 0,320 Z"/>
+      </svg>
+    </section>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== DIENSTEN ==================== -->
+      <section class="section-diensten" id="diensten" aria-labelledby="diensten-heading">
+        <div class="container">
+          <h2 id="diensten-heading" class="section-heading" data-i18n="servicesHeading">Diensten</h2>
+
+          <div class="services-grid">
+            <!-- Service 1: Ondersteuning bij klantcontact -->
+            <article class="service-card">
+              <div class="service-badge" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 100 100" fill="none">
+                  <!-- Headset headband -->
+                  <path d="M16 55 V45 C16 28 27 17 41 17 C55 17 66 28 66 45 V55" stroke="#3B2E3E" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M21 53 V45 C21 31 30 22 41 22 C52 22 61 31 61 45 V53" stroke="#3B2E3E" stroke-width="1.8" stroke-linecap="round"/>
+                  <!-- Left earcup -->
+                  <path d="M19 48 C12 48 10 53 10 60 C10 67 12 72 19 72 L22 72 V48 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.2" stroke-linejoin="round"/>
+                  <rect x="20" y="47" width="4.5" height="26" rx="2.2" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2"/>
+                  <!-- Right earcup -->
+                  <path d="M63 48 C70 48 72 53 72 60 C72 67 70 72 63 72 L60 72 V48 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.2" stroke-linejoin="round"/>
+                  <rect x="57.5" y="47" width="4.5" height="26" rx="2.2" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2"/>
+                  <!-- Mic boom & capsule -->
+                  <path d="M61 73 C59 81 52 84 44 84" stroke="#3B2E3E" stroke-width="2.2" stroke-linecap="round"/>
+                  <rect x="35" y="80.5" width="11" height="6.5" rx="3.2" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2"/>
+                  <!-- Top speech bubble (lavender) -->
+                  <path d="M62 21 H88 C91 21 93 23 93 26 V40 C93 43 91 45 88 45 H71 L64 51 V45 H62 C59 45 57 43 57 40 V26 C57 23 59 21 62 21 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2" stroke-linejoin="round"/>
+                  <line x1="65" y1="28.5" x2="85" y2="28.5" stroke="#3B2E3E" stroke-width="1.9" stroke-linecap="round"/>
+                  <line x1="65" y1="33.5" x2="85" y2="33.5" stroke="#3B2E3E" stroke-width="1.9" stroke-linecap="round"/>
+                  <line x1="65" y1="38.5" x2="77" y2="38.5" stroke="#3B2E3E" stroke-width="1.9" stroke-linecap="round"/>
+                  <!-- Bottom speech bubble (warm peach #E9D0B4) -->
+                  <path d="M64 49 H90 C93 49 95 51 95 54 V66 C95 69 93 71 90 71 H86 V77 L79 71 H64 C61 71 59 69 59 66 V54 C59 51 61 49 64 49 Z" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2" stroke-linejoin="round"/>
+                  <circle cx="69.5" cy="60" r="2.1" stroke="#3B2E3E" stroke-width="1.8"/>
+                  <circle cx="77" cy="60" r="2.1" stroke="#3B2E3E" stroke-width="1.8"/>
+                  <circle cx="84.5" cy="60" r="2.1" stroke="#3B2E3E" stroke-width="1.8"/>
+                </svg>
+              </div>
+              <h3 class="service-title" data-i18n="service1Title">Ondersteuning bij klantcontact</h3>
+              <p class="service-desc" data-i18n="service1Desc">Zorgen voor klanttevredenheid</p>
+            </article>
+
+            <!-- Service 2: Agendabeheer -->
+            <article class="service-card">
+              <div class="service-badge" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 100 100" fill="none">
+                  <!-- Calendar body (peach #E9D0B4) -->
+                  <rect x="17" y="25" width="60" height="54" rx="7" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2.3"/>
+                  <!-- Calendar top header bar (lavender) -->
+                  <path d="M17 32 C17 28 20 25 24 25 H70 C74 25 77 28 77 32 V38 H17 V32 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.3"/>
+                  <!-- Top binding rings -->
+                  <rect x="29" y="18" width="5.5" height="13" rx="2.7" fill="#F1F1E5" stroke="#3B2E3E" stroke-width="2.2"/>
+                  <rect x="60" y="18" width="5.5" height="13" rx="2.7" fill="#F1F1E5" stroke="#3B2E3E" stroke-width="2.2"/>
+                  <!-- Date grid squares -->
+                  <rect x="25" y="45" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="37" y="45" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="49" y="45" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="61" y="45" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="25" y="57" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="37" y="57" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="49" y="57" width="7.5" height="7.5" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="25" y="69" width="7.5" height="6" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="37" y="69" width="7.5" height="6" rx="1.2" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <!-- Overlapping clock -->
+                  <circle cx="71" cy="70" r="17.5" fill="#F1F1E5" stroke="#3B2E3E" stroke-width="2.3"/>
+                  <circle cx="71" cy="70" r="13.5" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <path d="M71 61.5 V70 L77 74.5" stroke="#3B2E3E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-title" data-i18n="service2Title">Agendabeheer</h3>
+              <p class="service-desc" data-i18n="service2Desc">Je planning onder controle</p>
+            </article>
+
+            <!-- Service 3: Tussenpersoon & Relatiebeheer -->
+            <article class="service-card">
+              <div class="service-badge" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 100 100" fill="none">
+                  <!-- Left person (peach) -->
+                  <circle cx="35.5" cy="27.5" r="4.2" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2"/>
+                  <path d="M27.5 47 V40 C27.5 36.5 30.5 34.5 35.5 34.5 C38 34.5 40 35.2 41.2 36.2" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2" stroke-linecap="round"/>
+                  <!-- Right person (peach) -->
+                  <circle cx="64.5" cy="27.5" r="4.2" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2"/>
+                  <path d="M72.5 47 V40 C72.5 36.5 69.5 34.5 64.5 34.5 C62 34.5 60 35.2 58.8 36.2" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2" stroke-linecap="round"/>
+                  <!-- Center person (lavender) -->
+                  <circle cx="50" cy="24" r="5" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2"/>
+                  <path d="M39.5 49 V40.5 C39.5 35.5 44 32.5 50 32.5 C56 32.5 60.5 35.5 60.5 40.5 V49 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2" stroke-linejoin="round"/>
+                  <!-- Handshake base (peach #E9D0B4) -->
+                  <path d="M27 50 L43 45 C47 44 51 45 55 48 L71 50 L68 70 L57 77 C54 79 50 78.5 47 76 L32 69 L25 65 Z" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2.1" stroke-linejoin="round"/>
+                  <!-- Interlocking thumb/top clasp -->
+                  <path d="M68 50 L53 46 C49 45 45 47 42 50 L38 54 C36.5 55.5 37.5 58 39.5 58.5 C42 59 44.5 57.5 47 55.5 L50 53 L64 65 C66 66.5 67 69 65 71 C63.5 72.5 61 72 59.5 70.5 L53 65" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- Lower finger lines on right -->
+                  <path d="M61 72.5 C59.5 74.5 57 74.5 55 73 L49 68" stroke="#3B2E3E" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M56.5 75.5 C55 77 52.5 77 50.5 75.5 L45.5 71.5" stroke="#3B2E3E" stroke-width="2" stroke-linecap="round"/>
+                  <!-- 4 tucked fingers bottom-left -->
+                  <rect x="29" y="62.5" width="6.2" height="9" rx="3" transform="rotate(32 29 62.5)" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="34.5" y="65.5" width="6.2" height="9.5" rx="3" transform="rotate(32 34.5 65.5)" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="40" y="68.5" width="6.2" height="9.5" rx="3" transform="rotate(32 40 68.5)" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <rect x="45.5" y="71.5" width="5.8" height="8.5" rx="2.9" transform="rotate(32 45.5 71.5)" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <!-- Left cuff -->
+                  <path d="M16 51 L24 44 L31 53 L23 68 L14 63 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.1" stroke-linejoin="round"/>
+                  <!-- Right cuff -->
+                  <path d="M84 51 L76 44 L69 53 L77 68 L86 63 Z" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.1" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-title" data-i18n="service3Title">Tussenpersoon &amp; Relatiebeheer</h3>
+              <p class="service-desc" data-i18n="service3Desc">Hulp bij verzekeringen en andere handige diensten op maat</p>
+            </article>
+
+            <!-- Service 4: Digitale technologie -->
+            <article class="service-card">
+              <div class="service-badge" aria-hidden="true">
+                <svg class="service-icon" viewBox="0 0 100 100" fill="none">
+                  <!-- Monitor outer chassis -->
+                  <rect x="14" y="21" width="72" height="53" rx="5.5" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.3"/>
+                  <!-- Inner screen bezel -->
+                  <rect x="19" y="26" width="62" height="39" rx="2" fill="#D5C4E7" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <!-- Chin indicator button -->
+                  <rect x="47.5" y="68" width="5" height="3.2" rx="1" stroke="#3B2E3E" stroke-width="1.6"/>
+                  <!-- Monitor stand -->
+                  <path d="M43 74 L40 83 H60 L57 74" fill="#C7B4DC" stroke="#3B2E3E" stroke-width="2.2" stroke-linejoin="round"/>
+                  <line x1="33" y1="83.5" x2="67" y2="83.5" stroke="#3B2E3E" stroke-width="2.5" stroke-linecap="round"/>
+                  <!-- Padlock shackle -->
+                  <path d="M42.5 43.5 V38.5 C42.5 34.2 45.8 31 50 31 C54.2 31 57.5 34.2 57.5 38.5 V43.5" stroke="#3B2E3E" stroke-width="2.3" stroke-linecap="round"/>
+                  <path d="M45.5 43.5 V39 C45.5 36.2 47.5 34.2 50 34.2 C52.5 34.2 54.5 36.2 54.5 39 V43.5" stroke="#3B2E3E" stroke-width="1.7" stroke-linecap="round"/>
+                  <!-- Padlock body (warm peach #E9D0B4) -->
+                  <rect x="38.5" y="43" width="23" height="17" rx="3.2" fill="#E9D0B4" stroke="#3B2E3E" stroke-width="2.2"/>
+                  <!-- Keyhole -->
+                  <circle cx="50" cy="50" r="2.3" stroke="#3B2E3E" stroke-width="1.9"/>
+                  <line x1="50" y1="52.3" x2="50" y2="56.2" stroke="#3B2E3E" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-title" data-i18n="service4Title">Digitale technologie</h3>
+              <p class="service-desc" data-i18n="service4Desc">AI-tools op maat</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SEAMLESS WARM-TAN RIBBON WAVE ==================== -->
+      <div class="wave-ribbon-tan" aria-hidden="true">
+        <svg viewBox="0 0 1200 135" preserveAspectRatio="none">
+          <!-- Double-sided organic warm tan ribbon transitioning cleanly from Diensten into Waarom Eli-Cares? -->
+          <path fill="#DFC19B" d="M 0,48 C 210,16 420,8 650,24 C 860,38 1040,12 1200,0 L 1200,82 C 1020,22 805,12 585,68 C 365,124 165,125 0,94 Z"/>
+        </svg>
+      </div>
+
+      <!-- ==================== WAAROM ELI-CARES? ==================== -->
+      <section class="section-why" id="over-mij" aria-labelledby="why-heading">
+        <div class="container why-container">
+          <h2 id="why-heading" class="section-heading" data-i18n="whyHeading">Waarom Eli-Cares?</h2>
+
+          <div class="why-copy">
+            <p data-i18n="whyP1">Laten we eerlijk zijn: de administratie, de regels en de officiële kanalen in Nederland kunnen behoorlijk ingewikkeld en overweldigend zijn.</p>
+            <p data-i18n="whyP2">Omdat ik zelf ook de uitdaging heb gehad om hier mijn weg te vinden, begrijp ik als geen ander hoe frustrerend het is als alles in moeilijke ambtelijke taal wordt uitgelegd.</p>
+            <p data-i18n="whyP3">Daarom is mijn missie bij Eli-Cares heel eenvoudig: heldere, praktische ondersteuning in mensentaal voor iedere kleine ondernemer die het overzicht wil bewaren. Bij Eli-Cares verbinden we ook verschillende ondernemers met elkaar, zodat we ook elkaar kunnen helpen.</p>
+            <p data-i18n="whyP4">Handig om te weten: Spreek je liever Engels of Spaans, of ken je ondernemers voor wie dat fijner is? Geen probleem, je kunt bij mij terecht in het Nederlands, Engels en Spaans. Samen maken we het ondernemerschap een stuk makkelijker, overzichtelijker en houden we het gezellig!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ORGANIC LAVENDER WAVE + CONTACT ==================== -->
+      <div class="contact-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path fill="#CCBAE0" d="M 0,72 C 195,8 395,12 630,66 C 850,116 1045,86 1200,32 L 1200,120 L 0,120 Z"/>
+        </svg>
+      </div>
+
+      <section class="section-contact" id="contact" aria-labelledby="contact-heading">
+        <div class="container contact-container">
+          <h2 id="contact-heading" class="section-heading" data-i18n="contactHeading">Laten we kennismaken</h2>
+
+          <div class="contact-grid">
+            <!-- Left column: Contact Form -->
+            <form class="contact-form" id="contact-form" novalidate>
+              <!-- Honeypot field for spam bots -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="company-website">Website</label>
+                <input type="text" id="company-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name" class="sr-only" data-i18n="formNameLabel">Naam</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Naam"
+                  data-i18n-placeholder="formNamePlaceholder"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="sr-only" data-i18n="formEmailLabel">E-mail</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="E-mail"
+                  data-i18n-placeholder="formEmailPlaceholder"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="sr-only" data-i18n="formMessageLabel">Bericht</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Bericht"
+                  data-i18n-placeholder="formMessagePlaceholder"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit" id="contact-submit" data-i18n="formSubmit">Verzenden!</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <!-- Right column: Contact Info -->
+            <aside class="contact-info" aria-labelledby="contact-info-heading">
+              <h3 id="contact-info-heading" class="contact-info-heading" data-i18n="contactInfoHeading">Contact info</h3>
+
+              <ul class="contact-list">
+                <li>
+                  <a href="mailto:info@eli-cares.com" class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor" d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13zm2.3.5 6.7 5.2L18.7 6H5.3zm13.7 2.2-6.4 5a1 1 0 0 1-1.2 0L5 8.2V18.5c0 .28.22.5.5.5h13a.5.5 0 0 0 .5-.5V8.2z"/>
+                    </svg>
+                    <span>info@eli-cares.com</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#contact-form" class="contact-item" data-contact-phone>
+                    <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.47.27-.29.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.17 1.42z"/>
+                    </svg>
+                    <span data-i18n="phonePlaceholder">phone/WhatsApp</span>
+                  </a>
+                </li>
+              </ul>
+
+              <div class="social-links" aria-label="Social media" data-i18n-aria-label="socialMediaLabel">
+                <a href="#contact-form" class="social-link" data-social="facebook" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M12 2C6.48 2 2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94C22 6.5 17.52 2 12 2z"/>
+                  </svg>
+                </a>
+                <a href="#contact-form" class="social-link" data-social="youtube" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M21.58 7.19a2.51 2.51 0 0 0-1.77-1.78C18.25 5 12 5 12 5s-6.25 0-7.81.41a2.51 2.51 0 0 0-1.77 1.78C2 8.76 2 12 2 12s0 3.24.42 4.81a2.51 2.51 0 0 0 1.77 1.78C5.75 19 12 19 12 19s6.25 0 7.81-.41a2.51 2.51 0 0 0 1.77-1.78C22 15.24 22 12 22 12s0-3.24-.42-4.81zM10 15V9l5.2 3L10 15z"/>
+                  </svg>
+                </a>
+                <a href="#contact-form" class="social-link" data-social="linkedin" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </a>
+                <a href="#contact-form" class="social-link" data-social="instagram" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                  </svg>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+  </main>
+
+  <!-- ==================== MINIMAL FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-line">
+        <span>&copy; <span id="footer-year">2026</span> Eli-Cares &middot; Virtual Assistant</span>
+        <span class="footer-dot" aria-hidden="true">&middot;</span>
+        <button type="button" class="footer-privacy-btn" id="open-privacy-btn" data-i18n="footerPrivacy">Privacy (AVG)</button>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Minimal GDPR / AVG Privacy Dialog -->
+  <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-dialog-title">
+    <div class="privacy-dialog-body">
+      <h2 id="privacy-dialog-title" data-i18n="privacyTitle">Privacyverklaring (AVG)</h2>
+      <p data-i18n="privacyText1">Eli-Cares respecteert jouw privacy. Deze website plaatst geen trackingcookies en laadt alle lettertypen lokaal, zonder gegevens te delen met derde partijen.</p>
+      <p data-i18n="privacyText2">De gegevens die je invult in het contactformulier (naam, e-mailadres en bericht) worden uitsluitend gebruikt om op jouw aanvraag te reageren en worden niet aan derden verstrekt. Voor vragen of verwijderingsverzoeken kun je mailen naar info@eli-cares.com.</p>
+      <button type="button" class="btn-submit privacy-close-btn" id="close-privacy-btn" data-i18n="privacyClose">Sluiten</button>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
