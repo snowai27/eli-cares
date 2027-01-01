@@ -1,0 +1,12 @@
+.git
+.gitignore
+assets
+fonts
+index.html
+styles.css
+script.js
+favicon.svg
+CNAME
+robots.txt
+sitemap.xml
+README.md

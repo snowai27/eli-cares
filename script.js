@@ -10,7 +10,7 @@
    * When empty, submitting opens a pre-filled email draft to info@eli-cares.com
    * and informs the visitor transparently (never faking a server delivery).
    */
-  const CONTACT_ENDPOINT = '';
+  const CONTACT_ENDPOINT = 'https://api.eli-cares.com/api/contact';
   const CONTACT_EMAIL = 'info@eli-cares.com';
 
   /**
