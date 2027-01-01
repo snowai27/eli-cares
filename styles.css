@@ -746,34 +746,6 @@ a {
   color: var(--ink-primary);
 }
 
-.social-links {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  color: var(--ink-primary);
-  border-radius: 50%;
-  transition: color 0.18s ease, transform 0.18s ease;
-}
-
-.social-link svg {
-  width: 24px;
-  height: 24px;
-}
-
-.social-link:hover {
-  color: var(--plum-btn-hover);
-  transform: translateY(-2px);
-}
-
 /* ==========================================================================
    MINIMAL FOOTER & PRIVACY DIALOG
    ========================================================================== */
